@@ -63,6 +63,21 @@ Low-discount orders generated the highest gross profit (£933.25).
 - Evaluate sales volume and product mix before changing discount policies.
 - Monitor gross margin alongside revenue growth.
 
+## Data Visualisations
+
+### Category Profitability
+![Category Profitability](Category%20Profitability.png)
+
+### Regional Gross Margin
+![Regional Gross Margin](Regional%20Gross%20Margin.png)
+
+### Monthly Revenue Trend
+![Monthly Revenue Trend](Monthly%20Revenue%20Trend.png)
+
+### Discount Impact on Gross Margin
+![Discount Impact on Gross Margin](Discount%20Impact%20On%20Gross%20Margin.png)
+
+
 ## Project Files
 - [Retail Business Analysis.xlsx](Retail%20Business%20Analysis.xlsx)
 
