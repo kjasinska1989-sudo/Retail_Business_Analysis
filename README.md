@@ -1,5 +1,19 @@
 # Retail Business Analysis – Q1 2026
 
+## Executive Summary
+
+During Q1 2026, the business generated £6,847.50 in net revenue and £2,268.50 in gross profit, achieving an overall gross margin of 33.13%.
+
+The Kitchen category generated the highest revenue but recorded the lowest gross margin (14.12%), while Fitness achieved the highest gross margin (45.47%).
+
+London led in revenue, whereas Birmingham delivered the highest gross profit and gross margin.
+
+Monthly revenue increased by approximately 89% between January and March, although gross margin declined from 38.17% to 31.70%.
+
+High-discount orders generated the highest revenue but achieved the lowest gross margin (16.85%), while low-discount orders contributed the highest gross profit (£933.25).
+
+Management should investigate product costs, pricing and discount strategies, while monitoring profitability alongside revenue growth.
+
 ## Project Overview
 This project analyses retail sales and profitability using Google Sheets. The objective is to identify revenue trends, evaluate business performance and provide actionable recommendations.
 
